@@ -38,7 +38,7 @@ percent.mt < 10
 
 Variable genes = 3000
 PCA dimensions = 1:30
-Resolution = 0.5
+Resolution = 0.8
 UMAP dimensions = 1:30
 
 ## Marker gene analysis
